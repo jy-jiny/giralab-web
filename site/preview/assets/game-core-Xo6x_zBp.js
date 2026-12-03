@@ -1,0 +1,1 @@
+import"./pets-C05DLNra.js";import{E as e}from"./game-core-BCJDHA0_.js";export{e as createGame};

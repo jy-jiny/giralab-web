@@ -1,0 +1,1 @@
+import{a as e}from"./i18n-Dn1gfbQO.js";export{e as setLanguage};
